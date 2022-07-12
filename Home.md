@@ -2,6 +2,11 @@ Welcome to the unity-hololens2-notes wiki!
 
 # Useful Links -- HoloLens2
 
+## Main Pages
+
+- [Mixed Reality official Documentation](https://docs.microsoft.com/en-us/windows/mixed-reality/)
+- [Azure Spatial Anchors official Documentation](https://docs.microsoft.com/en-us/azure/spatial-anchors/)
+
 ## About the device
 
 .. 
